@@ -1,0 +1,33 @@
+[
+  {"type": "Rock", "name": "Đá tảng", "base_damage": 1, "warning": "né sang làn khác!"},
+  {"type": "Fireball", "name": "Cầu lửa", "base_damage": 1, "warning": "cẩn thận lan sang làn bên!"},
+  {"type": "Bomb", "name": "Bom hẹn giờ", "base_damage": 2, "warning": "gõ 'g' để gỡ bom"},
+  {
+    "type": "Event",
+    "title": "Rương tiếp tế",
+    "prompt": "Bạn tìm thấy rương tiếp tế! Hãy chọn 1 phần thưởng:",
+    "options": [
+      {"label": "Hồi phục +1 HP đã mất", "effect": "heal", "amount": 1},
+      {"label": "Chọn vũ khí mới (+1 Sát thương vĩnh viễn)", "effect": "upgrade_weapon", "amount": 1}
+    ]
+  },
+  {
+    "type": "Event",
+    "title": "Suối nguồn sinh lực",
+    "prompt": "Bạn bắt gặp suối nước thiêng giữa tháp! Hãy chọn 1 phần thưởng:",
+    "options": [
+      {"label": "Uống nước hồi +1 HP đã mất", "effect": "heal", "amount": 1},
+      {"label": "Nhúng kiếm vào nước (+1 Sát thương vĩnh viễn)", "effect": "upgrade_weapon", "amount": 1}
+    ]
+  },
+  {
+    "type": "Event",
+    "title": "Lò rèn cổ đại",
+    "prompt": "Bạn phát hiện lò rèn cổ! Hãy chọn 1 phần thưởng:",
+    "options": [
+      {"label": "Băng bó vết thương (+1 HP đã mất)", "effect": "heal", "amount": 1},
+      {"label": "Tôi luyện vũ khí (+1 Sát thương vĩnh viễn)", "effect": "upgrade_weapon", "amount": 1}
+    ]
+  }
+]
+

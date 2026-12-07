@@ -1,0 +1,26 @@
+{
+  "easy": {
+    "label": "Dễ",
+    "tower_height": 4,
+    "start_hp": 5,
+    "projectiles_per_floor": 1,
+    "base_points": 10,
+    "boss_hp": 3
+  },
+  "medium": {
+    "label": "Trung bình",
+    "tower_height": 5,
+    "start_hp": 4,
+    "projectiles_per_floor": 1,
+    "base_points": 20,
+    "boss_hp": 4
+  },
+  "hard": {
+    "label": "Khó",
+    "tower_height": 6,
+    "start_hp": 3,
+    "projectiles_per_floor": 2,
+    "base_points": 30,
+    "boss_hp": 5
+  }
+}
